@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" type="text/javascript"></script>
+
+    <meta name="description" content="SpaceMine P2E NFT metaverse game service" />
+    <link rel="icon" href="/img/favicon.png" type="image/png" />
+    <link rel="canonical" href="https://space-mine.io/" />    
+    <meta property="og:site_name" content="SpaceMine" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SpaceMine" />
+    <meta property="og:description" content="SpaceMine - Revolutionizing Solar Planets Mining" />
+    <meta property="og:url" content="https://space-mine.io/" />
+    <meta property="og:image" content="https://space-mine.io/img/spacemine.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SpaceMine" />
+    <meta name="twitter:description" content="SpaceMine P2E NFT metaverse game service." />
+    <meta name="twitter:url" content="https://space-mine.io/" />
+    <meta name="twitter:image" content="https://space-mine.io/img/spacemine.png" />
+    <meta name="twitter:site" content="@spacemineio" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+
+    <title>SpaceMine: Revolutionizing Solar Planets Mining</title>
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/main.css">
+    <script src="/js/main.js" type="text/javascript" defer></script>
+    <script type="text/javascript">
+        $(function () {
+            $.get("/news/", function(data){
+                // $(this).children("div:first").html(data);
+                const latestNews = $('.newsInn>li',data)[0];
+                const latestWrap = document.querySelector('#newsModal .inner div');
+                latestWrap.innerHTML = latestNews.innerHTML;
+            });                                                                                                                         
+        });
+    </script>
+</head>
+
+<body onload="init();" style="overflow:hidden;">
+    <div id="wrap" class="index">
+        <header id="header" class="index"></header>
+        
+        <main id="container" class="index">
+            <h2 class="blind">container Area</h2>
+            <div id="visual">
+                <div class="inner index">
+                    <p class="imgWrap desktop">
+                        <img class="bg" src="/img/visual_main.gif" alt="bg_img">
+                    </p>
+                    <div class="leftSide">
+                        <div class="textBox">
+                            <h3>SPACEMINE METAVERSE</h3>
+                            <p>REVOLUTIONIZING SOLAR PLANETS MINING</p>
+                        </div>
+                    </div>
+                    <div class="imgArea desktop">
+                        <div class="inner index">
+                            <ul class="imgs">
+                                <li>
+                                    <a href="/news/" title="news">NEWS</a>
+                                    <i></i>
+                                    <span onclick="location.replace('/news/')"></span>
+                                </li>
+                                <li>
+                                    <a href="/nftMarket/" title="nftMarket">NFT MARKETS</a>
+                                    <i></i>
+                                    <span onclick="location.replace('/nftMarket/')"></span>
+                                </li>
+                                <li>
+                                    <a href="/playDemo/" title="play_demo">PLAY DEMO</a>
+                                    <i></i>
+                                    <span onclick="location.replace('/playDemo/')"></span>
+                                </li>
+                                <li>
+                                    <a href="#none" title="allocation&amp;roadmap" onclick="tokenModal(this, 'open');" class="tokenModal">TOKEN ALLOCATION<br/> / ROADMAP</a>
+                                    <i></i>
+                                    <span onclick="tokenModal(this, 'open');" class="tokenModal"></span>
+                                </li>
+                            </ul>
+                            <p class="subImg0"><img src="/img/visual_s0.png" alt="subImg0"></p>
+                            <p class="subImg1"><img src="/img/visual_s0.png" alt="subImg0"></p>
+                            <p class="subImg2"><img src="/img/visual_s1.png" alt="subImg1"></p>
+                        </div>
+                    </div>
+                    <ul class="linkArea indexMob">
+                        <li onclick="location.replace('/news/')">NEWS</li>
+                        <li onclick="location.replace('/nftMarket/')">NFT MARKETS</li>
+                        <li onclick="location.replace('/playDemo/')">PLAY DEMO</li>
+                        <li onclick="drawModal('mobAllocation');">ALLOCATION</li>
+                        <li onclick="drawModal('mobRoadmap')">ROADMAP</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer id="footer"  class="ver1 index">
+            <h3 class="blind">footerArea</h3>
+            <div class="laptop">
+                <p class="copy">&copy; 2022 by SPACEMINE</p>
+                <p class="snsWrap">
+                    <a href="https://t.me/spacemineio" title="telegram">
+                        <img class="img0" src="/img/footer_sns0.png" alt="sns0">
+                        <img class="img1" src="/img/footer_sns0_1.png" alt="sns0">
+                    </a>
+                    <a href="https://twitter.com/account/access" title="twitter">
+                        <img class="img0" src="/img/footer_sns1.png" alt="sns1">
+                        <img class="img1" src="/img/footer_sns1_1.png" alt="sns1">
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCJoKxChBqYXknKMdPnbybaw" title="youtube">
+                        <img class="img0" src="/img/footer_sns2.png" alt="sns2">
+                        <img class="img1" src="/img/footer_sns2_1.png" alt="sns2">
+                    </a>
+                    <a href="https://github.com/SpaceMineOfficial/SpaceMine/releases" title="github">
+                        <img class="img0" src="/img/footer_sns3.png" alt="sns3">
+                        <img class="img1" src="/img/footer_sns3_1.png" alt="sns3">
+                    </a>
+                </p>
+                <p class="address">3 Coleman Street #03-24, Peninsula Shopping Complex Singapore, 179804, Singapore</p>
+            </div>
+            <div class="mobile">
+                <p class="copy">&copy; 2022 by SPACEMINE</p>
+                <p class="snsWrap">
+                    <a href="https://t.me/spacemineio" title="telegram">
+                        <img class="img0" src="/img/footer_sns0.png" alt="sns0">
+                        <img class="img1" src="/img/footer_sns0_1.png" alt="sns0">
+                    </a>
+                    <a href="https://twitter.com/account/access" title="twitter">
+                        <img class="img0" src="/img/footer_sns1.png" alt="sns1">
+                        <img class="img1" src="/img/footer_sns1_1.png" alt="sns1">
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCJoKxChBqYXknKMdPnbybaw" title="youtube">
+                        <img class="img0" src="/img/footer_sns2.png" alt="sns2">
+                        <img class="img1" src="/img/footer_sns2_1.png" alt="sns2">
+                    </a>
+                    <a href="https://github.com/SpaceMineOfficial/SpaceMine/releases" title="github">
+                        <img class="img0" src="/img/footer_sns3.png" alt="sns3">
+                        <img class="img1" src="/img/footer_sns3_1.png" alt="sns3">
+                    </a>
+                </p>
+                <p class="address">3 Coleman Street #03-24, Peninsula Shopping Complex Singapore, 179804, Singapore</p>
+            </div>
+        </footer>
+    </div>
+    
+    <div id="modalWrap">
+        <div id="tokenModal">
+            <ul class="titArea">
+                <li onclick="modalClk('allocation', this);" class="selected">token allocation</li>
+                <li onclick="modalClk('roadmap', this);">roadmap</li>
+            </ul>
+            <div id="allocation" style="display:block;">
+                <div class="topWrap">
+                    <p class="imgs">
+                        <img class="img0" src="/img/sub/allocation/m0.png" alt="main_img0">
+                        <img class="img1" src="/img/sub/allocation/m1.png" alt="main_img1">
+                    </p>
+                    <ul>
+                        <li><span><img src="/img/sub/allocation/s0.png" alt="mining">mining 60%</span><b></b><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s1.png" alt="founders">founders 10%</span><b></b><i></i><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s2.png" alt="public_sales">public sales 10%</span><b></b><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s3.png" alt="advisor">advisor 5%</span><b></b><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s4.png" alt="marketing">marketing 5%</span><b></b><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s5.png" alt="private_sales">private sales 5%</span><b></b><i></i></li>
+                        <li><span><img src="/img/sub/allocation/s6.png" alt="r&amp;d">r&amp;d 5%</span><b></b><i></i><i></i></li>
+                    </ul>
+                </div>
+                <div class="btmWrap">
+                    <p class="ttlAvail">
+                        <span class="tit">Total Available</span>
+                        <span><b>96.4M</b></span>
+                    </p>
+                    <p class="ttlSupply">
+                        <span class="tit">Total Supply</span>
+                        <span><b>964M</b></span>
+                    </p>
+                </div>
+            </div>
+            <div id="roadmap">
+                <ul>
+                    <li>
+                        <p class="txt">
+                            <b>2021.2Q</b>
+                            <span>SPACE MINE Client Interface Development</span>
+                            <b>2021.3Q</b>
+                            <span>Blockchain Framework Development</span>
+                            <b>2021.4Q</b>
+                            <span>SPACE MINE MARS 3D Virtual World Development</span>
+                        </p>
+                        <p class="imgs">
+                            <img class="img1" src="/img/modal_m0.png" alt="roadmap0">
+                            <img class="img0" src="/img/modal_m2.png" alt="roadmap1">
+                            <span class="year">2021</span>
+                        </p>
+                        <i class="icon"><b></b><span></span></i>
+                    </li>
+                    <li>
+                        <p class="txt">
+                            <b>2022.1Q</b>
+                            <span>SPACE MINE Phase 1-1 Open (Mars 10 Mine)</span>
+                            <b>2022.3Q</b>
+                            <span>Space MINE Phase 1-2 Open (mars 100 Mine)</span>
+                            <b>2022.4Q</b>
+                            <span>SPACE MINE Phase 2-1 Jupiter Mine NFT Sales</span>
+                        </p>
+                        <p class="imgs">
+                            <img class="img1" src="/img/modal_m1.png" alt="roadmap1">
+                            <img class="img0" src="/img/modal_m2.png" alt="roadmap1">
+                            <span class="year">2022</span>
+                        </p>
+                        <i class="icon"><b></b><span></span></i>
+                    </li>
+                    <li>
+                        <p class="txt">
+                            <b>2023.1Q</b>
+                            <span>SPACE MINE Phase 2-2 Open (jupiter 50 Mine)</span>
+                            <b>2023.3Q</b>
+                            <span>SPACE MINE Phase 2-3 Open (jupiter 500 Mine)</span>
+                        </p>
+                        <p class="imgs">
+                            <img class="img1" src="/img/modal_m1.png" alt="roadmap1">
+                            <img class="img0" src="/img/modal_m2.png" alt="roadmap1">
+                            <span class="year">2023</span>
+                        </p>
+                        <i class="icon"><b></b><span></span></i>
+                    </li>
+                    <li>
+                        <p class="txt">
+                            <b>2024</b>
+                            <span>Upgrade Development to Multiverse</span>
+                        </p>
+                        <p class="imgs">
+                            <img class="img1" src="/img/modal_m1.png" alt="roadmap1">
+                            <span class="year">2024</span>
+                        </p>
+                        <i class="icon"><b></b><span></span></i>
+                    </li>
+                </ul>
+            </div>
+            <p class="btnArea" onclick="tokenModal(this,'close');">
+                <span></span>
+                <span></span>
+            </p>
+        </div>
+        <div id="mobModal">
+            <div id="mobAllocation">
+                <ul>
+                    <li>
+                        <span><b>Public Sale</b> <i>(10%)</i></span>
+                        <span>96,400,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>Marketing</b> <i>(5%)</i></span>
+                        <span>48,200,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>R&amp;D</b> <i>(5%)</i></span>
+                        <span>48,200,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>P2E -Mining</b> <i>(60%)</i></span>
+                        <span>578,400,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>Founders</b> <i>(10%)</i></span>
+                        <span>96,400,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>Advisor</b> <i>(5%)</i></span>
+                        <span>48,200,000<i> MINE</i></span>
+                    </li>
+                    <li>
+                        <span><b>Private Sales</b> <i>(5%)</i></span>
+                        <span>48,200,000<i> MINE</i></span>
+                    </li>
+                </ul>
+            </div>
+            <div id="mobRoadmap">
+                <img src="/img/roadmap.png" alt="roadmap">
+            </div>
+            <p class="btnArea" onclick="mobModal(this);">
+                <span></span>
+                <span></span>
+            </p>
+        </div>
+        <div id="newsModal">
+            <p class="btnArea" onclick="mobModal(this);">
+                <span></span>
+                <span></span>
+            </p>
+            <div class="inner" onclick="location.replace('/news/')">
+                <div></div>
+            </div>
+        </div>
+        <span id="modalBg"></span>
+    </div>
+</body>
+</html>
