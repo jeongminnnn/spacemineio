@@ -261,10 +261,6 @@
   height: 100vh;
 }
 
-#wrap.contact {
-  min-height: 100vh;
-}
-
 #wrap.team {
   background: #000;
 }
@@ -307,11 +303,6 @@
 
 #container.index {
   height: 100vh;
-}
-
-#container.contact {
-  min-height: 0;
-  padding-bottom: 5%;
 }
 
 #container #visual {
@@ -405,152 +396,6 @@
 #container div.inner.demo .descWrap li {
   line-height: 25px;
   padding-bottom: 25px;
-}
-
-#container div.inner.contact {
-  padding-top: 150px;
-}
-
-#container div.inner.contact form {
-  width: 20%;
-  height: -webkit-fit-content;
-  height: -moz-fit-content;
-  height: fit-content;
-  padding: 40px 50px;
-  margin: 0 auto;
-  color: #eee;
-  background-color: #000;
-  border: 1px solid #121212;
-  border-radius: 10px;
-  -webkit-box-shadow: 0 15px 25px #0c0c0c;
-          box-shadow: 0 15px 25px #0c0c0c;
-  text-align: center;
-}
-
-#container div.inner.contact form fieldset {
-  border: 0;
-}
-
-#container div.inner.contact form legend {
-  padding-bottom: 10%;
-  font-size: 2em;
-  text-align: center;
-}
-
-#container div.inner.contact form input, #container div.inner.contact form textarea {
-  width: 100%;
-  line-height: 2.5;
-  margin-bottom: 5%;
-  background-color: transparent;
-  border: 0;
-  border-bottom: 1px solid rgba(238, 238, 238, 0.6);
-  outline: none;
-  color: #eee;
-  text-indent: .8em;
-  font-family: inherit;
-  font-size: 1em;
-  letter-spacing: .1em;
-}
-
-#container div.inner.contact form textarea {
-  resize: vertical;
-}
-
-#container div.inner.contact form #issueWrap div {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-}
-
-#container div.inner.contact form #issueWrap div ul {
-  -ms-flex-preferred-size: 0;
-      flex-basis: 0;
-  -webkit-box-flex: 1;
-      -ms-flex-positive: 1;
-          flex-grow: 1;
-}
-
-#container div.inner.contact .btnArea {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  font-weight: bold;
-  margin-bottom: 40px;
-}
-
-#container div.inner.contact .btnArea a {
-  position: relative;
-  display: inline-block;
-  padding: 6% 21%;
-  color: #ddd;
-  text-decoration: none;
-  text-transform: uppercase;
-  -webkit-transition: 0.5s;
-  transition: 0.5s;
-  letter-spacing: 4px;
-  overflow: hidden;
-  cursor: pointer;
-}
-
-#container div.inner.contact .btnArea a span {
-  position: absolute;
-  display: block;
-}
-
-#container div.inner.contact .btnArea a span:nth-child(1) {
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: -webkit-gradient(linear, left top, right top, from(transparent), to(#ddd));
-  background: linear-gradient(90deg, transparent, #ddd);
-  -webkit-animation: animate1 2s linear infinite;
-          animation: animate1 2s linear infinite;
-}
-
-#container div.inner.contact .btnArea a span:nth-child(2) {
-  top: -100%;
-  right: 0;
-  width: 2px;
-  height: 100%;
-  background: -webkit-gradient(linear, left top, left bottom, from(transparent), to(#ddd));
-  background: linear-gradient(180deg, transparent, #ddd);
-  -webkit-animation: animate2 2s linear infinite;
-          animation: animate2 2s linear infinite;
-  -webkit-animation-delay: 0.5s;
-          animation-delay: 0.5s;
-}
-
-#container div.inner.contact .btnArea a span:nth-child(3) {
-  bottom: 0;
-  right: 0;
-  width: 100%;
-  height: 0px;
-  background: -webkit-gradient(linear, right top, left top, from(transparent), to(#ddd));
-  background: linear-gradient(270deg, transparent, #ddd);
-  -webkit-animation: animate3 2s linear infinite;
-          animation: animate3 2s linear infinite;
-  -webkit-animation-delay: 1s;
-          animation-delay: 1s;
-}
-
-#container div.inner.contact .btnArea a span:nth-child(4) {
-  bottom: -100%;
-  left: 0;
-  width: 2px;
-  height: 100%;
-  background: -webkit-gradient(linear, left bottom, left top, from(transparent), to(#ddd));
-  background: linear-gradient(360deg, transparent, #ddd);
-  -webkit-animation: animate4 2s linear infinite;
-          animation: animate4 2s linear infinite;
-  -webkit-animation-delay: 1.5s;
-          animation-delay: 1.5s;
 }
 
 #container div.inner.team {
@@ -1618,12 +1463,6 @@
 }
 
 @media (min-width: 319px) and (max-width: 1023px) {
-  #wrap.contact {
-    min-height: 100vh;
-  }
-  #wrap.contact #container {
-    padding-bottom: 90px;
-  }
   #header {
     left: 0;
     text-align: center;
@@ -1690,28 +1529,6 @@
   }
   #header #gnb li {
     padding-bottom: 8%;
-  }
-  #container.contact {
-    min-height: 0;
-  }
-  #container div.inner.contact {
-    padding-top: 90px;
-  }
-  #container div.inner.contact form {
-    width: 65%;
-    height: -webkit-fit-content;
-    height: -moz-fit-content;
-    height: fit-content;
-    max-width: 300px;
-    padding: 30px;
-    font-size: 0.8rem;
-  }
-  #container div.inner.contact .btnArea {
-    padding-top: 10px;
-    line-height: 40px;
-  }
-  #container div.inner.contact input {
-    line-height: 30px;
   }
   #container div.inner.demo {
     position: static;
@@ -1841,19 +1658,6 @@
   }
   #container div.inner .leftSide .textBox p {
     text-indent: 30px;
-  }
-  #container div.inner.contact form {
-    min-width: 300px;
-  }
-  #container div.inner.contact form a {
-    margin: 40px 0;
-  }
-  #container div.inner.contact form a:hover {
-    background: #ddd;
-    color: #050801;
-    -webkit-box-shadow: 0 0 5px #ddd, 0 0 25px #ddd, 0 0 50px #ddd, 0 0 200px #ddd;
-            box-shadow: 0 0 5px #ddd, 0 0 25px #ddd, 0 0 50px #ddd, 0 0 200px #ddd;
-    -webkit-box-reflect: below 1px linear-gradient(transparent, rgba(5, 8, 1, 0.5));
   }
   #container div.inner.demo {
     width: 1200px;
