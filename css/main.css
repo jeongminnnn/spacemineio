@@ -328,27 +328,6 @@
   right: -60px;
 }
 
-#container.nft {
-  overflow: auto;
-  padding-bottom: 10%;
-}
-
-#container.nft img {
-  display: block;
-  margin: 10% auto 0;
-  width: 40%;
-}
-
-#container.nft a {
-  display: block;
-  color: #eee;
-  text-align: center;
-}
-
-#container.nft a:hover, #container.nft a:focus {
-  text-decoration: underline;
-}
-
 #container.contact {
   min-height: 0;
   padding-bottom: 5%;
@@ -1952,13 +1931,6 @@
   }
   #container div.inner.contact input {
     line-height: 30px;
-  }
-  #container div.inner.nft .txtWrap {
-    width: 90%;
-    margin: 0 auto;
-  }
-  #container div.inner.nft .txtWrap img {
-    width: 100%;
   }
   #container div.inner.demo {
     position: static;

@@ -76,23 +76,7 @@
             }
         }
     }
-    &.nft {
-        overflow: auto;
-        padding-bottom: 10%;
-        img {
-            display: block;
-            margin: 10% auto 0;
-            width: 40%; 
-        }
-        a {
-            display: block;
-            color: #eee;
-            text-align: center;
-            &:hover, &:focus {
-                text-decoration: underline;
-            }
-        }
-    }
+    
     &.contact {
         min-height: 0;
         padding-bottom: 5%;        
@@ -1397,15 +1381,6 @@
                 }
                 input {
                     line-height: 30px;
-                }
-            }
-            &.nft {
-                .txtWrap {
-                    width: 90%;
-                    margin:0 auto;
-                    img {
-                        width: 100%;
-                    }
                 }
             }
             &.demo {
