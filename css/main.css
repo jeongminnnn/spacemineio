@@ -309,25 +309,6 @@
   height: 100vh;
 }
 
-#container.news {
-  position: relative;
-}
-
-#container.news .imgArea img {
-  position: absolute;
-}
-
-#container.news .imgArea .img0 {
-  bottom: -136px;
-  left: 0;
-}
-
-#container.news .imgArea .img1 {
-  width: 400px;
-  top: 45px;
-  right: -60px;
-}
-
 #container.contact {
   min-height: 0;
   padding-bottom: 5%;
@@ -358,129 +339,6 @@
   position: absolute;
   left: 0;
   top: 0;
-}
-
-#container div.inner.news {
-  font-size: 13px;
-  color: #eee;
-}
-
-#container div.inner.news .mainTit {
-  text-align: center;
-}
-
-#container div.inner.news .mainTit h3 {
-  padding-bottom: 15px;
-}
-
-#container div.inner.news .mainCont .newsList {
-  text-align: center;
-}
-
-#container div.inner.news .mainCont .newsList li {
-  cursor: pointer;
-}
-
-#container div.inner.news .mainCont .newsWrap {
-  font-family: sans-serif;
-  background-color: rgba(0, 0, 0, 0.6);
-  overflow: hidden;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn > li h4 {
-  font-family: nulshock;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn > li > ol {
-  margin-left: 15px;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn > li > ol li {
-  margin-left: 15px;
-  margin-bottom: 10px;
-  line-height: 25px;
-  list-style-type: decimal;
-  word-break: break-all;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn > li ul {
-  margin-left: 15px;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn > li ul li {
-  margin-left: 15px;
-  margin-bottom: 10px;
-  line-height: 25px;
-  list-style-type: '- ';
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn p {
-  padding-bottom: 10px;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn p.pdgTop {
-  padding-top: 15px;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn a {
-  color: #eee;
-}
-
-#container div.inner.news .mainCont .newsWrap .newsInn a:hover, #container div.inner.news .mainCont .newsWrap .newsInn a:focus {
-  text-decoration: underline;
-}
-
-#container div.inner.news .mainCont .newsWrap .btnArea span {
-  display: block;
-  position: absolute;
-  top: 50%;
-  -webkit-transform: translateY(-50%);
-          transform: translateY(-50%);
-  cursor: pointer;
-}
-
-#container div.inner.news .mainCont .newsWrap .btnArea .prev {
-  left: 15px;
-  width: 0;
-  height: 0;
-  border-top: 8px solid transparent;
-  border-bottom: 8px solid transparent;
-  border-right: 11px solid rgba(1, 245, 255, 0.4);
-  -webkit-transition: all .3s;
-  transition: all .3s;
-}
-
-#container div.inner.news .mainCont .newsWrap .btnArea .prev:hover, #container div.inner.news .mainCont .newsWrap .btnArea .prev:focus {
-  border-right-color: #4D9DA1;
-}
-
-#container div.inner.news .mainCont .newsWrap .btnArea .next {
-  right: 15px;
-  width: 0;
-  height: 0;
-  border-top: 8px solid transparent;
-  border-bottom: 8px solid transparent;
-  border-left: 11px solid rgba(1, 245, 255, 0.4);
-  -webkit-transition: all .3s;
-  transition: all .3s;
-}
-
-#container div.inner.news .mainCont .newsWrap .btnArea .next:hover, #container div.inner.news .mainCont .newsWrap .btnArea .next:focus {
-  border-left-color: #4D9DA1;
-}
-
-#container div.inner.news .imgArea img {
-  position: absolute;
-}
-
-#container div.inner.news .imgArea .img0 {
-  bottom: 0;
-  left: 0;
-}
-
-#container div.inner.news .imgArea .img1 {
-  top: 0;
-  right: 0;
 }
 
 #container div.inner.demo {
@@ -1760,14 +1618,6 @@
 }
 
 @media (min-width: 319px) and (max-width: 1023px) {
-  #wrap.news {
-    position: relative;
-    overflow: hidden;
-    min-height: 100vh;
-  }
-  #wrap.news #container {
-    padding-bottom: 90px;
-  }
   #wrap.contact {
     min-height: 100vh;
   }
@@ -1843,75 +1693,6 @@
   }
   #container.contact {
     min-height: 0;
-  }
-  #container div.inner.news .mainTit {
-    padding-top: 90px;
-  }
-  #container div.inner.news .mainCont {
-    width: 90%;
-    margin: 0 auto;
-    font-size: 0.7rem;
-  }
-  #container div.inner.news .mainCont .newsList {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-  }
-  #container div.inner.news .mainCont .newsList li {
-    width: 24%;
-    padding: 0 0.5% 4%;
-  }
-  #container div.inner.news .mainCont .newsList li:hover, #container div.inner.news .mainCont .newsList li:focus {
-    color: #006266;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn {
-    width: 100% !important;
-    margin-left: 0 !important;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li {
-    width: 100% !important;
-    padding: 8%;
-    -webkit-box-sizing: border-box;
-            box-sizing: border-box;
-    border: 1px solid rgba(1, 245, 255, 0.4);
-    margin-bottom: 5%;
-    border-radius: 5px;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li:first-child {
-    margin-left: 0;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn h4 {
-    line-height: 18px;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn .imgs img {
-    width: 30px;
-  }
-  #container div.inner.news .mainCont .newsWrap .moreBtn {
-    width: 20px;
-    height: 30px;
-    position: relative;
-    margin: 0 auto;
-    cursor: pointer;
-    -webkit-transition: -webkit-transform .4s;
-    transition: -webkit-transform .4s;
-    transition: transform .4s;
-    transition: transform .4s, -webkit-transform .4s;
-  }
-  #container div.inner.news .mainCont .newsWrap .moreBtn span {
-    position: absolute;
-    text-align: center;
-    bottom: 50%;
-    width: 100%;
-    height: 2px;
-    background-color: #006266;
-  }
-  #container div.inner.news .mainCont .newsWrap .moreBtn span:first-child {
-    -webkit-transform: rotate(90deg);
-            transform: rotate(90deg);
-  }
-  #container div.inner.news .mainCont .newsWrap .moreBtn:hover, #container div.inner.news .mainCont .newsWrap .moreBtn:focus, #container div.inner.news .mainCont .newsWrap .moreBtn:active {
-    -webkit-transform: rotate(90deg);
-            transform: rotate(90deg);
   }
   #container div.inner.contact {
     padding-top: 90px;
@@ -2060,89 +1841,6 @@
   }
   #container div.inner .leftSide .textBox p {
     text-indent: 30px;
-  }
-  #container div.inner.news {
-    width: 50vw;
-    height: -webkit-fit-content;
-    height: -moz-fit-content;
-    height: fit-content;
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
-    bottom: 0;
-    margin: auto;
-    z-index: 1;
-  }
-  #container div.inner.news .mainTit {
-    padding-left: 170px;
-    padding-bottom: 4%;
-  }
-  #container div.inner.news .mainCont {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
-  }
-  #container div.inner.news .mainCont .newsList {
-    width: 170px;
-    padding-right: 3%;
-    line-height: 46px;
-    font-size: 0.9rem;
-  }
-  #container div.inner.news .mainCont .newsList li {
-    margin-bottom: 8%;
-    background-image: url("/news/img/btnImg0.png");
-    background-size: cover;
-  }
-  #container div.inner.news .mainCont .newsList li:hover, #container div.inner.news .mainCont .newsList li:focus {
-    background-image: url("/news/img/btnImg1.png");
-  }
-  #container div.inner.news .mainCont .newsList li p {
-    line-height: 40px;
-  }
-  #container div.inner.news .mainCont .newsWrap {
-    width: calc(97% - 170px);
-    height: 50vh;
-    position: relative;
-    border: 1px solid rgba(1, 245, 255, 0.4);
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn {
-    height: 100%;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li {
-    width: 5.55%;
-    height: 100%;
-    padding: 30px 50px;
-    -webkit-box-sizing: border-box;
-            box-sizing: border-box;
-    float: left;
-    overflow-y: auto;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    background-color: transparent;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li::-webkit-scrollbar {
-    width: 12px;
-    background-color: transparent;
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn > li::-webkit-scrollbar-thumb {
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    background-color: rgba(1, 245, 255, 0.4);
-  }
-  #container div.inner.news .mainCont .newsWrap .newsInn h4 {
-    line-height: 30px;
-    padding-bottom: 15px;
-    font-size: 1.2em;
-  }
-  #container div.inner.news p {
-    line-height: 21px;
-  }
-  #container div.inner.news h3 {
-    font-size: 1.9em;
-    padding-bottom: 1%;
   }
   #container div.inner.contact form {
     min-width: 300px;
