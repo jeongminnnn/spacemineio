@@ -1062,6 +1062,50 @@
   animation: imgAni2 5s linear infinite alternate-reverse;
 }
 
+@-webkit-keyframes breath {
+  0% {
+    -webkit-transform: scaleX(1);
+            transform: scaleX(1);
+  }
+  100% {
+    -webkit-transform: scaleX(0.95);
+            transform: scaleX(0.95);
+  }
+}
+
+@keyframes breath {
+  0% {
+    -webkit-transform: scaleX(1);
+            transform: scaleX(1);
+  }
+  100% {
+    -webkit-transform: scaleX(0.95);
+            transform: scaleX(0.95);
+  }
+}
+
+@-webkit-keyframes breath2 {
+  0% {
+    -webkit-transform: skewX(-10deg) scaleX(1);
+            transform: skewX(-10deg) scaleX(1);
+  }
+  100% {
+    -webkit-transform: skewX(-10deg) scaleX(0.95);
+            transform: skewX(-10deg) scaleX(0.95);
+  }
+}
+
+@keyframes breath2 {
+  0% {
+    -webkit-transform: skewX(-10deg) scaleX(1);
+            transform: skewX(-10deg) scaleX(1);
+  }
+  100% {
+    -webkit-transform: skewX(-10deg) scaleX(0.95);
+            transform: skewX(-10deg) scaleX(0.95);
+  }
+}
+
 #wrap.nft #container {
   overflow: auto;
   padding-bottom: 10%;

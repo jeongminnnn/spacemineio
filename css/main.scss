@@ -654,6 +654,22 @@
     $color-highlight-fire: rgba(255, 236, 168, 1);
     $color-primary-fire: rgba(255, 138, 48, 1);
     $color-secondary-fire: rgba(240, 96, 29, 1);
+    @keyframes breath {
+        0% {
+            transform: scaleX(1)
+        }
+		100% {
+            transform: scaleX(0.95)
+        }
+    }
+	@keyframes breath2 {
+        0% {
+            transform: skewX(-10deg) scaleX(1)
+        }
+		100% {
+            transform: skewX(-10deg) scaleX(0.95)
+        }
+    }
 
     #container {
         overflow: auto;
