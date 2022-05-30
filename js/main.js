@@ -9,13 +9,10 @@ function init() {
     detectMediaSize(path);
 
     // header
-    drawHeader();
+    path === '/' || path === '/index.html' ? '' : drawHeader();
 
     // pages
-    if(path === '/') {
-
-        drawRoadMap()
-    }
+    path === '/' ? drawRoadMap() : '';
 }
 
 function detectMediaSize(path) {

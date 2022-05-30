@@ -42,7 +42,25 @@
 
 <body onload="init();" style="overflow:hidden;">
     <div id="wrap" class="index">
-        <header id="header" class="index"></header>
+        <header id="header" class="index">
+            <h1>
+                <a href="/" title="SpaceMine"><img src="/img/logo.png" alt="SpaceMine"></a>
+            </h1>
+            <nav id="gnb">
+                <h3 class="blind">navArea</h3>
+                <ul class="inner">
+                    <li><a href="/news/" title="news">NEWS</a></li>
+                    <li><a href="https://spacemine.gitbook.io/spacemine_whitepaper/" title="gitbook">GITBOOK</a></li>
+                    <li><a href="/team/" title="about_us">ABOUT US</a></li>
+                    <li><a href="/contact/" title="contact">CONTACT</a></li>
+                </ul>
+            </nav>
+            <p class="mobile" onclick="gnbClk(this);">
+                <span class="icon0"></span>
+                <span class="icon1"></span>
+                <span class="icon2"></span>
+            </p>
+        </header>
         
         <main id="container" class="index">
             <h2 class="blind">container Area</h2>
