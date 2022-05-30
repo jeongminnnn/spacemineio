@@ -1065,19 +1065,18 @@
 #wrap.nft #container {
   overflow: auto;
   padding-bottom: 10%;
-  padding-top: 100px;
   margin: 0 auto;
 }
 
 #wrap.nft #container .btn {
-  margin: 0 auto 5%;
+  margin: 0 auto 2%;
   border: 1px solid green;
   -webkit-backdrop-filter: blur(10px);
           backdrop-filter: blur(10px);
   -webkit-transform: skewX(-10deg);
           transform: skewX(-10deg);
   height: 50px;
-  width: 200px;
+  width: 300px;
   border-radius: 20px 5px 20px 0px;
   position: relative;
   display: -webkit-box;
@@ -2096,6 +2095,9 @@
   .laptop, .desktop {
     display: none;
   }
+  #wrap.nft #container {
+    padding-top: 70px;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -2301,6 +2303,9 @@
     background-color: rgba(0, 0, 0, 0.7);
     -webkit-transform: translateY(1px);
             transform: translateY(1px);
+  }
+  #wrap.nft #container {
+    padding-top: 170px;
   }
   .mobile, .tablet {
     display: none;

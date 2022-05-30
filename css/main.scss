@@ -649,6 +649,7 @@
     }
 }
 
+///////////////////////////// nftMarket /////////////////////////////
 #wrap.nft {
     $color-highlight-fire: rgba(255, 236, 168, 1);
     $color-primary-fire: rgba(255, 138, 48, 1);
@@ -657,16 +658,14 @@
     #container {
         overflow: auto;
         padding-bottom: 10%;
-        padding-top: 100px;
         margin: 0 auto;
         .btn {
-            margin: 0 auto 5%;
-
+            margin: 0 auto 2%;
             border: 1px solid green;
             backdrop-filter: blur(10px);
             transform: skewX(-10deg);
             height: 50px;
-            width: 200px;
+            width: 300px;
             border-radius: 20px 5px 20px 0px;
             position: relative;
             display: flex;
@@ -1541,6 +1540,12 @@
     .laptop, .desktop {
         display: none;
     }
+
+    #wrap.nft {
+        #container {
+            padding-top: 70px;
+        }
+    }
 }
 
 ///////////////////////////// desktop /////////////////////////////
@@ -1750,6 +1755,12 @@
                 background-color: rgba($color--black, 0.7);
                 transform: translateY(1px);
             }
+        }
+    }
+
+    #wrap.nft {
+        #container {
+            padding-top: 170px;
         }
     }
 
