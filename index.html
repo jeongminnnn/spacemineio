@@ -27,15 +27,24 @@
     <title>SpaceMine: Revolutionizing Solar Planets Mining</title>
     <link rel="stylesheet" href="/css/reset.css">
     <link rel="stylesheet" href="/css/main.css">
-    <script src="/js/main.js" type="text/javascript" defer></script>
+    <script src="/js/main.js" type="text/javascript"></script>
     <script type="text/javascript">
         $(function () {
+
             $.get("/news/", function(data){
-                // $(this).children("div:first").html(data);
+
                 const latestNews = $('.newsInn>li',data)[0];
                 const latestWrap = document.querySelector('#newsModal .inner div');
                 latestWrap.innerHTML = latestNews.innerHTML;
             });                                                                                                                         
+        });
+
+        window.addEventListener('keydown', e => {
+
+            const btnArea = document.querySelector('#newsModal .btnArea');
+            e.key === 'Escape'
+                ? btnArea.parentElement.style.display = 'none'
+                : '';
         });
     </script>
 </head>
