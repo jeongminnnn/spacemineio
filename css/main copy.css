@@ -1,3 +1,15 @@
+@font-face {
+  font-family: 'Brunel Deck';
+  src: local("Brunel Deck Semibold"), local("Brunel-Deck-Semibold"), url("../news/font/BrunelDeck-Semibold.woff2") format("woff2"), url("../news/font/BrunelDeck-Semibold.woff") format("woff"), url("../news/font/BrunelDeck-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Benton';
+  src: url("../news/font/benton.ttf") format("ttf");
+}
+
 @-webkit-keyframes linkAni {
   0% {
     -webkit-transform: scale(1) translate(-1px, -1px);

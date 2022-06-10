@@ -4,40 +4,15 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--  -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" type="text/javascript"></script>
+    
+    <link rel="stylesheet" href="./css/lib/sliding.css" />
     <link rel="stylesheet" href="/css/reset.css">
     <link rel="stylesheet" href="/css/main.css">
     <script src="/js/main.js" type="text/javascript"></script>
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js" type="text/javascript"></script>
-    <script type="text/javascript">
-        $(function () {
-            // newsCont sliding window
-            $('.newsInn').prepend($('.newsInn>li:last')).css({'marginLeft':'-100%'});
-            $('#btnPrev').click(function() {
-                if($('#btnNext').css({'display':'none'})) {
-                    $('#btnNext').css({'display':'block'});
-                };
-                if($('.newsInn>li:last').attr('class').includes('last')) {
-                    $('#btnPrev').css({'display':'none'});
-                }
-                $('.newsInn').stop().animate({'marginLeft':'+=100%'}, 500, "swing", function(){
-                    $('.newsInn').prepend($('.newsInn>li:last')).css({'marginLeft':'-100%'});
-                });
-            });
-
-            let nextBtn = true;
-            $('#btnNext').click(function() {
-
-                $('#btnPrev').css({'display':'block'});
-                $('.newsInn').stop().animate({'marginLeft':'-=100%'}, 500, "swing", function() {
-
-                    $(this).append($('.newsInn>li:eq(0)')).css({'marginLeft':'-100%'});
-                    if($('.newsInn>li:eq(1)').attr('class').includes('last')) {
-                        $('#btnNext').css({'display':'none'});
-                    }
-                });
-            });
-        });
-    </script>
     <title>News | SpaceMine</title>
 </head>
 <body onload="init();">
@@ -45,36 +20,64 @@
         <header id="header" class="news"></header>
 
         <div id="container" class="news">
-            <div class="inner news">
-                <div class="mainTit">
-                    <h3>SpaceMine News</h3>
+            <div class="news__inner">
+                <div class="news__head">
+                    <h3>Latest News</h3>
                     <p class="desktop">
                         This is the SpaceaMine notice page.<br/>
                         Follow social media to get announcements faster.
                     </p>
                 </div>
-                <div class="mainCont">
-                    <ul class="newsList">
-                        <li class="news"><p onclick="newsClk('news');">NEWS</p></li>
-                        <li class="update"><p onclick="newsClk('update');">Update <span class="desktop">Notes</span></p></li>
-                        <li class="info"><p onclick="newsClk('info');">Info</p></li>
-                        <li class="bug"><p onclick="newsClk('bug');">Bug <span class="desktop">Reports</span></p></li>
+                <div class="news__main">
+                    <ul class="news__list">
+                        <li class="news" onclick="newsClk('news');">News</li>
+                        <li class="update" onclick="newsClk('update');">Update <span class="desktop">Notes</span></li>
+                        <li class="info" onclick="newsClk('info');">Info</li>
+                        <li class="bug" onclick="newsClk('bug');">Bug <span class="desktop">Reports</span></li>
                     </ul>
-                    <div class="newsWrap">
+                    <div class="news__cont">
+                        <div class="swiper news_wrap">
+                            <ul class="swiper-wrapper">
+                                <li class="swiper-slide news">
+                                    <b class="news__cate">news</b>
+                                    <h4>New Users must enter a referral code to sign up for SpaceMine wallet.</h4>
+                                    <p class="news__art">
+                                        <span class="pdgBtm">
+                                            Dear SpaceMine community,
+                                        </span>
+                                        <span>
+                                            New Users must enter a referral code to sign up for SpaceMine wallet. The referral code can be shared by the seller or the SpaceMine community.
+                                        </span>
+                                        
+                                    </p>
+                                    <p class="news__date">
+                                        Thank you<br/>
+                                        June 9th, 2022
+                                    </p>
+                                </li>
+                                <li class="swiper-slide news">
+                                    <b class="news__cate">news</b>
+                                    <h4>New Users must enter a referral code to sign up for SpaceMine wallet.</h4>
+                                    <p class="news__art">
+                                        <span class="pdgBtm">
+                                            Dear SpaceMine community,
+                                        </span>
+                                        <span>
+                                            New Users must enter a referral code to sign up for SpaceMine wallet. The referral code can be shared by the seller or the SpaceMine community.
+                                        </span>
+                                        
+                                    </p>
+                                    <p class="news__date">
+                                        Thank you<br/>
+                                        June 9th, 2022
+                                    </p>
+                                </li>
+                            </ul>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
                         <ul class="newsInn">
-                            <li class="news">
-                                <h4>[Notice] SpaceMine June 9th, 2022</h4>
-                                <p>
-                                    DEAR SPACEMINE COMMUNITY,
-                                </p>
-                                <p>
-                                    New Users must enter a referral code to sign up for SpaceMine wallet.
-                                </p>
-                                <p>
-                                    The referral code can be shared by the seller or the SpaceMine community.
-                                </p>
-                                <p class="pdgTop">THANK YOU</p>
-                            </li>
                             <li class="news">
                                 <h4>[Notice] SpaceMine June 8th, 2022</h4>
                                 <p>
@@ -644,10 +647,6 @@
                                 <p>THANK YOU.</p>
                             </li>
                         </ul>
-                        <p class="btnArea desktop">
-                            <span class="prev" id="btnPrev"></span>
-                            <span class="next" id="btnNext"></span>
-                        </p>
                     </div>
                 </div>
             </div>
@@ -658,6 +657,21 @@
         </div>
 
         <footer id="footer" class="ver2"></footer>
+
+        <!--  -->
+        <link rel="stylesheet" href="./js/lib/sliding.js" />
+        <script>
+            const swiper = new Swiper(".swiper", {
+                pagination: {
+                el: ".swiper-pagination",
+                type: "progressbar",
+                },
+                navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+                },
+            });
+        </script>
     </div>
 </body>
 </html>
