@@ -220,43 +220,6 @@ function  tokenModal(thiss, direc) {
     }
 }
 
-function newsClk(cate) {
-    
-    const cates = document.querySelectorAll('.newsInn > li');
-    const lists = document.querySelectorAll('.newsList > li');
-
-    cates.forEach(function(cateEl) {
-        
-        cateEl.style.display = 'none';
-        if(cateEl.className === cate) {
-            
-            cateEl.style.display = 'block';
-        }
-    });
-
-    if(wrap.offsetWidth >= 1007) {
-
-        lists.forEach(function(listEl) {
-
-            listEl.style.backgroundImage = 'url("/news/img/btnImg0.png")';
-            if(listEl.className === cate) {
-    
-                listEl.style.backgroundImage = 'url("/news/img/btnImg1.png")';
-            }
-        });
-    } else {
-
-        lists.forEach(function(listEl) {
-
-            listEl.style.color = '#fff';
-            if(listEl.className === cate) {
-    
-                listEl.style.color = 'rgba(1, 245, 255, 0.4)';
-            }
-        });
-    }
-}
-
 function gnbClk(thiss) {
     
     const gnbArea = document.getElementById('gnb');

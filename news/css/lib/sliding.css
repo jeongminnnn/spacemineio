@@ -124,13 +124,19 @@
      background-image: linear-gradient(to bottom, rgba(0, 0, 0, .5), rgba(0, 0, 0, 0))
  }
 
- .swiper-css-mode>.swiper-wrapper {
+ .swiper-css-mode>.swiper-wrapper, 
+ .swiper-slide {
      overflow: auto;
      scrollbar-width: none;
      -ms-overflow-style: none
  }
 
- .swiper-css-mode>.swiper-wrapper::-webkit-scrollbar {
+ .swiper-slide {
+     overflow-x: hidden;
+ }
+
+ .swiper-css-mode>.swiper-wrapper::-webkit-scrollbar,
+ .swiper-slide::-webkit-scrollbar {
      display: none
  }
 
