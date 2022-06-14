@@ -32,7 +32,7 @@
         $(function () {
             $.get("/news/", function(data){
                 // $(this).children("div:first").html(data);
-                const latestNews = $('.newsInn>li',data)[0];
+                const latestNews = $('.swiper-slide',data)[0];
                 const latestWrap = document.querySelector('#newsModal .inner div');
                 latestWrap.innerHTML = latestNews.innerHTML;
             });                                                                                                                         

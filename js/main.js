@@ -19,7 +19,6 @@ function detectMediaSize(path) {
 
     if(window.matchMedia('(min-width: 1007px)').matches) {
 
-        path === '/news/' ? drawNews() : '';
         path!== '/' ? drawFooter('desktop') : '';
     } else {
 
@@ -218,59 +217,6 @@ function  tokenModal(thiss, direc) {
         modalBg.style.opacity = '0';
         btn.style.zIndex = '-1';
         modalClk('allocation', titArea);
-    }
-}
-
-function drawNews() {
-            
-    const film = document.getElementsByClassName('newsInn')[0];
-    const scene = document.querySelectorAll('.newsInn>li');
-    const a = scene.length * 100;
-    const b = 100/scene.length;
-    const btnPrev = document.querySelector('#btnPrev');
-    scene[0].classList.add("last");
-
-    film.style.width = `${a}%`;
-    scene.forEach(function(ele){
-        ele.style.width = `${b}%`;
-    });
-    btnPrev.style.display = 'none';
-}
-
-function newsClk(cate) {
-    
-    const cates = document.querySelectorAll('.newsInn > li');
-    const lists = document.querySelectorAll('.newsList > li');
-
-    cates.forEach(function(cateEl) {
-        
-        cateEl.style.display = 'none';
-        if(cateEl.className === cate) {
-            
-            cateEl.style.display = 'block';
-        }
-    });
-
-    if(wrap.offsetWidth >= 1007) {
-
-        lists.forEach(function(listEl) {
-
-            listEl.style.backgroundImage = 'url("/news/img/btnImg0.png")';
-            if(listEl.className === cate) {
-    
-                listEl.style.backgroundImage = 'url("/news/img/btnImg1.png")';
-            }
-        });
-    } else {
-
-        lists.forEach(function(listEl) {
-
-            listEl.style.color = '#fff';
-            if(listEl.className === cate) {
-    
-                listEl.style.color = 'rgba(1, 245, 255, 0.4)';
-            }
-        });
     }
 }
 
