@@ -7,7 +7,6 @@
 
     <!--  -->
     <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js" type="text/javascript"></script>
     
     <link rel="stylesheet" href="./css/lib/sliding.css" />
 
@@ -32,10 +31,10 @@
                 </div>
                 <div class="news__main">
                     <ul class="news__list">
-                        <li data-value='' class="active">All</li>
-                        <li data-value='.news'>News</li>
-                        <li data-value='.update'>Update <span class="desktop">Notes</span></li>
-                        <li data-value='.bug'>Bug <span class="desktop">Reports</span></li>
+                        <li data-value='' class="active" onclick="newsClk(this);">All</li>
+                        <li data-value='.news' onclick="newsClk(this);">News</li>
+                        <li data-value='.update' onclick="newsClk(this);">Update <span class="desktop">Notes</span></li>
+                        <li data-value='.bug' onclick="newsClk(this);">Bug <span class="desktop">Reports</span></li>
                     </ul>
                     <div class="news__cont">
                         <div class="swiper news_wrap">

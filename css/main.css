@@ -462,10 +462,21 @@
   font-size: .95em;
 }
 
-#container.news .news__inner .news__main .news__cont .swiper-button-next:after,
-#container.news .news__inner .news__main .news__cont .swiper-button-prev:after {
+#container.news .news__inner .news__main .news__cont .swiper-button-next,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev {
+  -webkit-transition: .5s;
+  transition: .5s;
+}
+
+#container.news .news__inner .news__main .news__cont .swiper-button-next::after,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev::after {
   font-size: 23px;
   font-weight: 700;
+}
+
+#container.news .news__inner .news__main .news__cont .swiper-button-next:hover,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev:hover {
+  color: #31aeb3;
 }
 
 #container.news .news__inner .imgArea img {
@@ -1922,6 +1933,15 @@
   right: 5%;
 }
 
+#newsModal .inner div {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#newsModal .inner div::-webkit-scrollbar {
+  display: none;
+}
+
 @media (min-width: 319px) and (max-width: 1023px) {
   #wrap.news {
     overflow: hidden;
@@ -2389,20 +2409,6 @@
     overflow-y: auto;
     margin: 0 auto;
   }
-  #newsModal .inner::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    background-color: transparent;
-  }
-  #newsModal .inner::-webkit-scrollbar {
-    width: 12px;
-    background-color: transparent;
-  }
-  #newsModal .inner::-webkit-scrollbar-thumb {
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    background-color: rgba(19, 67, 134, 0.6);
-  }
   #newsModal .inner > div {
     word-break: break-word;
   }
@@ -2473,20 +2479,6 @@
     padding: 10px 40px 20px;
     overflow-y: auto;
     word-break: break-word;
-  }
-  #newsModal .inner > div::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    background-color: transparent;
-  }
-  #newsModal .inner > div::-webkit-scrollbar {
-    width: 12px;
-    background-color: transparent;
-  }
-  #newsModal .inner > div::-webkit-scrollbar-thumb {
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    background-color: rgba(132, 181, 165, 0.6);
   }
   #newsModal .inner p {
     padding: 5% 0;
