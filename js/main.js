@@ -243,17 +243,3 @@ function gnbClk(thiss) {
         return;
     }
 }
-
-function contactFunc() {
-
-    const contactForm = document.getElementById('contactForm')
-    const inputEls = contactForm.querySelectorAll('input')
-
-    inputEls.forEach(function(ele) {
-
-        let inputVal = ele.value.trim()
-        inputVal === '' ? console.log(1) : console.log(2)
-
-    });
-    // contactForm.submit()
-}

@@ -285,7 +285,7 @@
         }
         &.contact {
             padding-top: 150px;
-            form {
+            #contactForm {
                 width: 20%;
                 height: fit-content;
                 padding: 40px 50px;
@@ -303,11 +303,11 @@
                     padding-bottom: 10%;
                     font-size: 2em;
                     text-align: center;
-                    
                 }
-                input, textarea {
+                input, textarea, select {
                     width: 100%;
-                    line-height: 2.5;
+                    line-height: 2.5em;
+                    height: 2.5em;
                     margin-bottom: 5%;
                     background-color: transparent;
                     border: 0;
@@ -318,6 +318,14 @@
                     font-family: inherit;
                     font-size: 1em;
                     letter-spacing: .1em;
+                }
+                #subjects {
+                    color: #eeeeee73;
+                    text-transform: capitalize;
+                    option {
+                        background-color: #000;
+                        color: #fff;
+                    }
                 }
                 textarea {
                     resize: vertical;
@@ -1438,7 +1446,7 @@
         div.inner {
             &.contact {
                 padding-top: 90px;
-                form {
+                #contactForm {
                     width: 65%;
                     height: fit-content;
                     max-width: 300px;
@@ -1626,7 +1634,7 @@
                 }
             }
             &.contact {
-                form {
+                #contactForm {
                     min-width: 300px;
                     a {
                         margin: 40px 0;

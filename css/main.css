@@ -595,7 +595,7 @@
   padding-top: 150px;
 }
 
-#container div.inner.contact form {
+#container div.inner.contact #contactForm {
   width: 20%;
   height: -webkit-fit-content;
   height: -moz-fit-content;
@@ -611,19 +611,20 @@
   text-align: center;
 }
 
-#container div.inner.contact form fieldset {
+#container div.inner.contact #contactForm fieldset {
   border: 0;
 }
 
-#container div.inner.contact form legend {
+#container div.inner.contact #contactForm legend {
   padding-bottom: 10%;
   font-size: 2em;
   text-align: center;
 }
 
-#container div.inner.contact form input, #container div.inner.contact form textarea {
+#container div.inner.contact #contactForm input, #container div.inner.contact #contactForm textarea, #container div.inner.contact #contactForm select {
   width: 100%;
-  line-height: 2.5;
+  line-height: 2.5em;
+  height: 2.5em;
   margin-bottom: 5%;
   background-color: transparent;
   border: 0;
@@ -636,17 +637,27 @@
   letter-spacing: .1em;
 }
 
-#container div.inner.contact form textarea {
+#container div.inner.contact #contactForm #subjects {
+  color: #eeeeee73;
+  text-transform: capitalize;
+}
+
+#container div.inner.contact #contactForm #subjects option {
+  background-color: #000;
+  color: #fff;
+}
+
+#container div.inner.contact #contactForm textarea {
   resize: vertical;
 }
 
-#container div.inner.contact form #issueWrap div {
+#container div.inner.contact #contactForm #issueWrap div {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
 }
 
-#container div.inner.contact form #issueWrap div ul {
+#container div.inner.contact #contactForm #issueWrap div ul {
   -ms-flex-preferred-size: 0;
       flex-basis: 0;
   -webkit-box-flex: 1;
@@ -2073,7 +2084,7 @@
   #container div.inner.contact {
     padding-top: 90px;
   }
-  #container div.inner.contact form {
+  #container div.inner.contact #contactForm {
     width: 65%;
     height: -webkit-fit-content;
     height: -moz-fit-content;
@@ -2240,13 +2251,13 @@
   #container div.inner .leftSide .textBox p {
     text-indent: 30px;
   }
-  #container div.inner.contact form {
+  #container div.inner.contact #contactForm {
     min-width: 300px;
   }
-  #container div.inner.contact form a {
+  #container div.inner.contact #contactForm a {
     margin: 40px 0;
   }
-  #container div.inner.contact form a:hover {
+  #container div.inner.contact #contactForm a:hover {
     background: #ddd;
     color: #050801;
     -webkit-box-shadow: 0 0 5px #ddd, 0 0 25px #ddd, 0 0 50px #ddd, 0 0 200px #ddd;
