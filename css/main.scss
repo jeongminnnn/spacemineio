@@ -10,6 +10,7 @@
     }
     &.contact {
         min-height: 100vh;
+        font-family: 'Roboto', sans-serif;
     }
     &.team {
         background: $color--black;
@@ -198,7 +199,115 @@
     }
     &.contact {
         min-height: 0;
-        padding-bottom: 5%;        
+        padding-bottom: 5%;
+        div.inner {
+            padding-top: 150px;
+            #contactForm {
+                width: 20%;
+                height: fit-content;
+                padding: 40px 50px;
+                margin: 0 auto;
+                color: $color--white;
+                background-color: $color--black;
+                border: 1px solid #121212;
+                border-radius: 10px;
+                box-shadow: 0 15px 25px $color--lightblack;
+                text-align: center;
+                fieldset {
+                    border: 0;
+                    legend {
+                        padding-bottom: 10%;
+                        font-size: 2em;
+                        text-align: center;
+                    }
+                    input, textarea, select {
+                        width: 100%;
+                        line-height: 2.5em;
+                        height: 2.5em;
+                        margin-bottom: 5%;
+                        background-color: transparent;
+                        border: 0;
+                        border-bottom: 1px solid rgba($color--white, .6);
+                        outline: none;
+                        color: $color--white;
+                        text-indent: .8em;
+                        font-family: inherit;
+                        font-size: 1em;
+                        letter-spacing: .1em;
+                    }
+                    select {
+                        color: #eeeeee73;
+                        text-transform: capitalize;
+                        option {
+                            background-color: #000;
+                            color: #fff;
+                        }
+                    }
+                    textarea {
+                        resize: vertical;
+                    }
+                }
+                .contact__btn {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-weight: bold;
+                    margin-bottom: 40px;
+                    a {
+                        position: relative;
+                        display: inline-block;
+                        padding: 6% 21%;
+                        color: $news--white;
+                        text-decoration: none;
+                        text-transform: uppercase;
+                        transition: 0.5s;
+                        letter-spacing: 4px;
+                        overflow: hidden;
+                        cursor: pointer;
+                        span {
+                            position: absolute;
+                            display: block;
+                            &:nth-child(1) {
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+                                height: 2px;
+                                background: linear-gradient(90deg, transparent, $news--white);
+                                animation: animate1 2s linear infinite;
+                            }
+                            &:nth-child(2) {
+                                top: -100%;
+                                right: 0;
+                                width: 2px;
+                                height: 100%;
+                                background: linear-gradient(180deg, transparent, $news--white);
+                                animation: animate2 2s linear infinite;
+                                animation-delay: 0.5s;
+                            }
+                            &:nth-child(3) {
+                                bottom: 0;
+                                right: 0;
+                                width: 100%;
+                                height: 0px;
+                                background: linear-gradient(270deg, transparent, $news--white);
+                                animation: animate3 2s linear infinite;
+                                animation-delay: 1s;
+                            }
+                            &:nth-child(4) {
+                                bottom: -100%;
+                                left: 0;
+                                width: 2px;
+                                height: 100%;
+                                background: linear-gradient(360deg, transparent, $news--white);
+                                animation: animate4 2s linear infinite;
+                                animation-delay: 1.5s;
+                            }
+                        }
+                        
+                    }
+                }
+            }
+        }        
     }
     #visual {
         height: 100%;
@@ -212,7 +321,7 @@
                 img {
                     position: absolute;
                     right: 0;
-                    width: 100%;    // 22.05.19 해상도 변경시 오류 사항 수정
+                    width: 100%;
                 }
                 p {
                     width:100%; 
@@ -280,124 +389,6 @@
                 li {
                     line-height: 25px;
                     padding-bottom: 25px;
-                }
-            }
-        }
-        &.contact {
-            padding-top: 150px;
-            #contactForm {
-                width: 20%;
-                height: fit-content;
-                padding: 40px 50px;
-                margin: 0 auto;
-                color: $color--white;
-                background-color: $color--black;
-                border: 1px solid #121212;
-                border-radius: 10px;
-                box-shadow: 0 15px 25px $color--lightblack;
-                text-align: center;
-                fieldset {
-                    border: 0;
-                }
-                legend {
-                    padding-bottom: 10%;
-                    font-size: 2em;
-                    text-align: center;
-                }
-                input, textarea, select {
-                    width: 100%;
-                    line-height: 2.5em;
-                    height: 2.5em;
-                    margin-bottom: 5%;
-                    background-color: transparent;
-                    border: 0;
-                    border-bottom: 1px solid rgba($color--white, .6);
-                    outline: none;
-                    color: $color--white;
-                    text-indent: .8em;
-                    font-family: inherit;
-                    font-size: 1em;
-                    letter-spacing: .1em;
-                }
-                #subjects {
-                    color: #eeeeee73;
-                    text-transform: capitalize;
-                    option {
-                        background-color: #000;
-                        color: #fff;
-                    }
-                }
-                textarea {
-                    resize: vertical;
-                }
-                #issueWrap {
-                    div {
-                        display: flex;
-                        ul {
-                            flex-basis: 0;
-                            flex-grow: 1;
-                        }
-                    }
-                }
-            }
-            // btn css
-            .btnArea {
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                font-weight: bold;
-                margin-bottom: 40px;
-                a {
-                    position: relative;
-                    display: inline-block;
-                    padding: 6% 21%;
-                    color: $news--white;
-                    text-decoration: none;
-                    text-transform: uppercase;
-                    transition: 0.5s;
-                    letter-spacing: 4px;
-                    overflow: hidden;
-                    cursor: pointer;
-                    span {
-                        position: absolute;
-                        display: block;
-                        &:nth-child(1) {
-                            top: 0;
-                            left: 0;
-                            width: 100%;
-                            height: 2px;
-                            background: linear-gradient(90deg, transparent, $news--white);
-                            animation: animate1 2s linear infinite;
-                        }
-                        &:nth-child(2) {
-                            top: -100%;
-                            right: 0;
-                            width: 2px;
-                            height: 100%;
-                            background: linear-gradient(180deg, transparent, $news--white);
-                            animation: animate2 2s linear infinite;
-                            animation-delay: 0.5s;
-                        }
-                        &:nth-child(3) {
-                            bottom: 0;
-                            right: 0;
-                            width: 100%;
-                            height: 0px;
-                            background: linear-gradient(270deg, transparent, $news--white);
-                            animation: animate3 2s linear infinite;
-                            animation-delay: 1s;
-                        }
-                        &:nth-child(4) {
-                            bottom: -100%;
-                            left: 0;
-                            width: 2px;
-                            height: 100%;
-                            background: linear-gradient(360deg, transparent, $news--white);
-                            animation: animate4 2s linear infinite;
-                            animation-delay: 1.5s;
-                        }
-                    }
-                    
                 }
             }
         }

@@ -51,7 +51,7 @@
     <title>CONTACT | SpaceMine</title>
 </head>
 <body onload="init();">
-    <div id="wrap" class="contact" style="font-family: 'Roboto', sans-serif;">
+    <div id="wrap" class="contact">
         <header id="header" class="contact"></header>
 
         <div id="container" class="contact">
@@ -59,19 +59,30 @@
                 <form id="contactForm" action="./control.php" method="POST">
                     <fieldset>
                         <legend>Contact Us</legend>
-                        <input id="names" type="text" name="names" title="name" placeholder="First and Last Name" required maxlength="30"/>
-                        <input id="email" type="email" name="email" placeholder="Email" title="email" required maxlength="30"/>
+
+                        <label for="firstName">First Name</label>
+                        <input type="text" name="firstName" maxlength="30"/>
+
+                        <label for="lastName">Last Name</label>
+                        <input type="text" name="lastName" maxlength="30"/>
+
+                        <label for="email">Email</label>
+                        <input type="email" name="email" maxlength="30"/>
+
+                        <label for="subjects">subjects</label>
                         <select id="subjects" name="subjects" onchange="optionFunc(this);">
-                            <option value="subject" selected="selected">subject</option>
+                            <option value="" selected="selected">subject</option>
                             <option value="report a bug">report bug</option>
                             <option value="feedback">feedback</option>
                             <option value="questions">questions</option>
                             <option value="complaints">complaints</option>
                             <option value="partnership">partnership</option>
                         </select>
-                        <textarea id="msg" name="msg" cols="30" rows="1" title="msg" placeholder="Message" maxlength="200"></textarea>
+
+                        <label for="msg">Message</label>
+                        <textarea id="msg" name="msg" cols="30" rows="3" maxlength="200"></textarea>
                     </fieldset>
-                    <p class="btnArea">
+                    <p class="contact__btn">
                         <a onclick="formSubmit();">
                             <span></span>
                             <span></span>
