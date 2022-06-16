@@ -462,10 +462,21 @@
   font-size: .95em;
 }
 
-#container.news .news__inner .news__main .news__cont .swiper-button-next:after,
-#container.news .news__inner .news__main .news__cont .swiper-button-prev:after {
+#container.news .news__inner .news__main .news__cont .swiper-button-next,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev {
+  -webkit-transition: .5s;
+  transition: .5s;
+}
+
+#container.news .news__inner .news__main .news__cont .swiper-button-next::after,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev::after {
   font-size: 23px;
   font-weight: 700;
+}
+
+#container.news .news__inner .news__main .news__cont .swiper-button-next:hover,
+#container.news .news__inner .news__main .news__cont .swiper-button-prev:hover {
+  color: #31aeb3;
 }
 
 #container.news .news__inner .imgArea img {
@@ -584,7 +595,7 @@
   padding-top: 150px;
 }
 
-#container div.inner.contact form {
+#container div.inner.contact #contactForm {
   width: 20%;
   height: -webkit-fit-content;
   height: -moz-fit-content;
@@ -600,19 +611,20 @@
   text-align: center;
 }
 
-#container div.inner.contact form fieldset {
+#container div.inner.contact #contactForm fieldset {
   border: 0;
 }
 
-#container div.inner.contact form legend {
+#container div.inner.contact #contactForm legend {
   padding-bottom: 10%;
   font-size: 2em;
   text-align: center;
 }
 
-#container div.inner.contact form input, #container div.inner.contact form textarea {
+#container div.inner.contact #contactForm input, #container div.inner.contact #contactForm textarea, #container div.inner.contact #contactForm select {
   width: 100%;
-  line-height: 2.5;
+  line-height: 2.5em;
+  height: 2.5em;
   margin-bottom: 5%;
   background-color: transparent;
   border: 0;
@@ -625,17 +637,27 @@
   letter-spacing: .1em;
 }
 
-#container div.inner.contact form textarea {
+#container div.inner.contact #contactForm #subjects {
+  color: #eeeeee73;
+  text-transform: capitalize;
+}
+
+#container div.inner.contact #contactForm #subjects option {
+  background-color: #000;
+  color: #fff;
+}
+
+#container div.inner.contact #contactForm textarea {
   resize: vertical;
 }
 
-#container div.inner.contact form #issueWrap div {
+#container div.inner.contact #contactForm #issueWrap div {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
 }
 
-#container div.inner.contact form #issueWrap div ul {
+#container div.inner.contact #contactForm #issueWrap div ul {
   -ms-flex-preferred-size: 0;
       flex-basis: 0;
   -webkit-box-flex: 1;
@@ -1922,6 +1944,15 @@
   right: 5%;
 }
 
+#newsModal .inner div {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#newsModal .inner div::-webkit-scrollbar {
+  display: none;
+}
+
 @media (min-width: 319px) and (max-width: 1023px) {
   #wrap.news {
     overflow: hidden;
@@ -2053,7 +2084,7 @@
   #container div.inner.contact {
     padding-top: 90px;
   }
-  #container div.inner.contact form {
+  #container div.inner.contact #contactForm {
     width: 65%;
     height: -webkit-fit-content;
     height: -moz-fit-content;
@@ -2220,13 +2251,13 @@
   #container div.inner .leftSide .textBox p {
     text-indent: 30px;
   }
-  #container div.inner.contact form {
+  #container div.inner.contact #contactForm {
     min-width: 300px;
   }
-  #container div.inner.contact form a {
+  #container div.inner.contact #contactForm a {
     margin: 40px 0;
   }
-  #container div.inner.contact form a:hover {
+  #container div.inner.contact #contactForm a:hover {
     background: #ddd;
     color: #050801;
     -webkit-box-shadow: 0 0 5px #ddd, 0 0 25px #ddd, 0 0 50px #ddd, 0 0 200px #ddd;
@@ -2389,20 +2420,6 @@
     overflow-y: auto;
     margin: 0 auto;
   }
-  #newsModal .inner::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    background-color: transparent;
-  }
-  #newsModal .inner::-webkit-scrollbar {
-    width: 12px;
-    background-color: transparent;
-  }
-  #newsModal .inner::-webkit-scrollbar-thumb {
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    background-color: rgba(19, 67, 134, 0.6);
-  }
   #newsModal .inner > div {
     word-break: break-word;
   }
@@ -2473,20 +2490,6 @@
     padding: 10px 40px 20px;
     overflow-y: auto;
     word-break: break-word;
-  }
-  #newsModal .inner > div::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    border-radius: 10px;
-    background-color: transparent;
-  }
-  #newsModal .inner > div::-webkit-scrollbar {
-    width: 12px;
-    background-color: transparent;
-  }
-  #newsModal .inner > div::-webkit-scrollbar-thumb {
-    border-radius: 10px;
-    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-    background-color: rgba(132, 181, 165, 0.6);
   }
   #newsModal .inner p {
     padding: 5% 0;
