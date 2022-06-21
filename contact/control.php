@@ -13,15 +13,19 @@
 	$email = $_POST['email'];
 	$subjects = $_POST['subjects'];
 	$msg = $_POST['msg'];
+	$compName = $_POST['compName'];
+	$compWeb = $_POST['compWeb'];
+	$compCountry = $_POST['compCountry'];
+	$compDesc = $_POST['compDesc'];
 
 	if($names !=="" && $email !=="" && $subjects !=="" && $msg !=="") {
 			
 		$sql = "INSERT INTO contact	
-		(names, email, subjects, msg, dates)
+		(names, email, subjects, msg, dates, compName, compWeb, compCountry, compDesc)
 		VALUES
-		('$names', '$email', '$subjects', '$msg', NOW())";
+		('$names', '$email', '$subjects', '$msg', NOW(), '$compName', '$compWeb', '$compCountry', '$compDesc')";
 
 		mysqli_query($conn, $sql);
-		echo "<meta http-equiv='Refresh' content='1; url=./index.php'/>";
+		echo "<meta http-equiv='Refresh' content='1; url=./result.html'/>";
 	}
 ?>

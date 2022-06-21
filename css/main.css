@@ -264,6 +264,24 @@
   }
 }
 
+@-webkit-keyframes msgSent {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes msgSent {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 #wrap {
   font-family: nulshock;
   background-image: url("/img/sub/background.gif");
@@ -524,39 +542,74 @@
 }
 
 #container.contact div.inner #contactForm fieldset legend {
-  padding-bottom: 10%;
+  padding-bottom: 5%;
   font-size: 2em;
   text-align: center;
 }
 
-#container.contact div.inner #contactForm fieldset input, #container.contact div.inner #contactForm fieldset textarea, #container.contact div.inner #contactForm fieldset select {
+#container.contact div.inner #contactForm fieldset .contact__input {
+  position: relative;
+  padding-top: 5%;
+  font-size: 1em;
+}
+
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm {
+  border-bottom: 1px solid rgba(238, 238, 238, 0.6);
+}
+
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm label {
+  position: absolute;
+  text-indent: 0.8em;
+  top: 27px;
+  letter-spacing: 2px;
+  color: #ccc;
+  -webkit-transition: .5s ease-out;
+  transition: .5s ease-out;
+}
+
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm input, #container.contact div.inner #contactForm fieldset .contact__input .border-btm textarea, #container.contact div.inner #contactForm fieldset .contact__input .border-btm select {
   width: 100%;
-  line-height: 2.5em;
-  height: 2.5em;
-  margin-bottom: 5%;
+  height: 40px;
   background-color: transparent;
   border: 0;
-  border-bottom: 1px solid rgba(238, 238, 238, 0.6);
   outline: none;
   color: #eee;
-  text-indent: .8em;
+  text-indent: .5em;
   font-family: inherit;
   font-size: 1em;
   letter-spacing: .1em;
 }
 
-#container.contact div.inner #contactForm fieldset select {
-  color: #eeeeee73;
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm select {
   text-transform: capitalize;
+  color: #ccc;
 }
 
-#container.contact div.inner #contactForm fieldset select option {
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm select option {
   background-color: #000;
   color: #fff;
 }
 
-#container.contact div.inner #contactForm fieldset textarea {
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm textarea {
+  height: 60px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  padding-top: 15px;
   resize: vertical;
+  text-indent: 0;
+  padding-left: .5em;
+}
+
+#container.contact div.inner #contactForm fieldset .contact__input .border-btm textarea#msg {
+  height: 90px;
+}
+
+#container.contact div.inner #contactForm fieldset .contact__input .error-msg {
+  display: none;
+  color: #c95d5d;
+  font-size: .6em;
+  text-align: right;
+  padding-top: .5em;
 }
 
 #container.contact div.inner #contactForm .contact__btn {
@@ -570,6 +623,7 @@
       -ms-flex-align: center;
           align-items: center;
   font-weight: bold;
+  padding-top: 1.5em;
   margin-bottom: 40px;
 }
 
@@ -640,6 +694,41 @@
           animation: animate4 2s linear infinite;
   -webkit-animation-delay: 1.5s;
           animation-delay: 1.5s;
+}
+
+#container.contact div.inner #contactForm.sent__wrap {
+  position: relative;
+  height: 45vh;
+}
+
+#container.contact div.inner #contactForm.sent__wrap .sent__inner {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 20%;
+  margin: 0 auto;
+  width: 70%;
+  height: -webkit-fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+#container.contact div.inner #contactForm.sent__wrap .sent__inner .form__icon {
+  font-size: 4em;
+  color: #84B5A5;
+  -webkit-animation: msgSent 1.5s ease-out;
+          animation: msgSent 1.5s ease-out;
+}
+
+#container.contact div.inner #contactForm.sent__wrap .sent__inner h3 {
+  font-size: 2em;
+  color: #84B5A5;
+  padding: 3% 0;
+}
+
+#container.contact div.inner #contactForm.sent__wrap .sent__inner .form__txt {
+  line-height: 1.7;
+  font-size: .8em;
 }
 
 #container #visual {
@@ -1195,6 +1284,7 @@
 #wrap.nft #container .btn::before {
   content: "";
   display: block;
+  z-index: -1;
   width: calc(100% - 22px);
   height: calc(50px - 8px);
   -webkit-animation: breath 2s infinite alternate;
@@ -2080,8 +2170,7 @@
     padding: 30px;
     font-size: 0.8rem;
   }
-  #container div.inner.contact .btnArea {
-    padding-top: 10px;
+  #container div.inner.contact .contact__btn {
     line-height: 40px;
   }
   #container div.inner.contact input {
