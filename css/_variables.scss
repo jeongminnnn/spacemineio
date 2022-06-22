@@ -255,3 +255,13 @@ $breakpoint-tablet: 850px;
         bottom: 100%;
     }
 }
+
+@keyframes msgSent {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
