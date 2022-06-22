@@ -555,6 +555,8 @@
 
 #container.contact div.inner #contactForm fieldset .contact__input .border-btm {
   border-bottom: 1px solid rgba(238, 238, 238, 0.6);
+  -webkit-transition: .4s;
+  transition: .4s;
 }
 
 #container.contact div.inner #contactForm fieldset .contact__input .border-btm label {
@@ -2492,12 +2494,13 @@
   }
   #newsModal .inner {
     width: 90%;
-    height: calc(90vh - 30px - 5%);
-    overflow-y: auto;
+    height: calc(90vh - 30px - 10%);
     margin: 0 auto;
   }
   #newsModal .inner > div {
     word-break: break-word;
+    height: 100%;
+    overflow-y: auto;
   }
   #newsModal .inner p {
     padding: 3% 0;

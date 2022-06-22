@@ -106,7 +106,8 @@
 
       const isBlank = validateArr.find(ele => ele.value === '')
       const isError = validateArr.find(ele => ele.parentElement.nextElementSibling.style.display === 'block')
-      isBlank || isError ? '' : contactForm.submit()
+      // isBlank || isError ? '' : contactForm.submit()
+      isBlank || isError ? console.log(2) : console.log(1)
     }
 
     function labelFunc(thiss) {

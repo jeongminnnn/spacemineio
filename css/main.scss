@@ -226,6 +226,7 @@
                         font-size: 1em;
                         .border-btm {
                             border-bottom: 1px solid rgba($color--white, .6);
+                            transition: .4s;
                             label {
                                 position: absolute;
                                 text-indent: 0.8em;
@@ -1354,10 +1355,10 @@
 #newsModal {
     .inner div {
         scrollbar-width: none;
-        -ms-overflow-style: none
+        -ms-overflow-style: none;
     }
     .inner div::-webkit-scrollbar {
-        display: none
+        display: none;
     }
 }
 
@@ -1863,11 +1864,12 @@
         }
         .inner {
             width: 90%;
-            height: calc(90vh - 30px - 5%);
-            overflow-y: auto;
+            height: calc(90vh - 30px - 10%);
             margin: 0 auto;
             > div {
                 word-break: break-word;
+                height: 100%;
+                overflow-y: auto;
             }
             p {
                 padding: 3% 0;

@@ -264,6 +264,24 @@
   }
 }
 
+@-webkit-keyframes msgSent {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes msgSent {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 #wrap {
   font-family: nulshock;
   background-image: url("/img/sub/background.gif");
