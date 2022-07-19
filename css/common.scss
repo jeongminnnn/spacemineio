@@ -59,7 +59,7 @@ body {
                         a {
                             padding: 0 30px;
                             color: $color--main3;
-                            &:hover, &:focus, .selected {
+                            &:hover, &:focus, &.active {
                                 color: $color--main0;
                             }
                         }
@@ -347,6 +347,7 @@ body.contact {
 ///////////////////////////// NEWS /////////////////////////////
 body.news {
     height: 100vh;
+    background-color: #000;
     overflow: hidden;
     .wrap {
         padding-bottom: 0;
@@ -362,7 +363,7 @@ body.news {
         @include flex-center;
         .inner {
             max-width: 960px;
-            height: 60%;
+            height: 60vh;
             z-index: 1;
             .news__head {
                 line-height: 1.7;
@@ -1585,6 +1586,9 @@ body.aboutus {
                     transition: 1s ease-in-out;
                     a {
                         color: #a5a5a5;
+                        &:hover, &:focus, &.active {
+                            color: #fff;
+                        }
                     }
                 }
                 &.active {
@@ -1614,7 +1618,7 @@ body.aboutus {
             }
         }
         footer {
-            height: 15vh;
+            height: 70px;
             .inner .snsWrap {
                 padding-bottom: 0;
                 a {
@@ -1628,24 +1632,41 @@ body.aboutus {
     }
 
     body.news {
-        main .inner {
-            .news__head {
-                padding-left: 0;
-            }
-            .news__main {
-                flex-direction: column;
-                .news__list {
-                    display: flex;
-                    width: 100%;
-                    justify-content: space-between;
-                    padding-right: 0;
-                    li {
-                        padding: 0 4%;
+        $color--newsList : #006266;
+        overflow: visible;
+        main {
+            background-color: gold;
+            padding-top: 90px;
+            height: fit-content;
+            font-size: 11px;
+            .inner {
+                min-height: 500px;
+
+                .news__head {
+                    padding-left: 0;
+                }
+                .news__main {
+                    flex-direction: column;
+                    .news__list {
+                        display: flex;
+                        width: 100%;
+                        justify-content: space-between;
+                        padding-right: 0;
+                        li {
+                            width: 25%;
+                            padding: 0 4%;
+                            background-image: none;
+                            &.active, &:hover, &:focus {
+                                background-image: none;
+                                color: $color--newsList;
+                            }
+                        }
                     }
                 }
-            }
+        }
         }
         footer {
+            position: static;
             .inner {
                 > * {
                     position: static;
@@ -1653,6 +1674,9 @@ body.aboutus {
                 .infoWrap {
                     background: none;
                     align-items: center;
+                }
+                &::after {
+                    display: none;
                 }
             }
         }

@@ -279,7 +279,7 @@ body header .inner nav ul li a {
   padding: 0 30px;
   color: #364B44;
 }
-body header .inner nav ul li a:hover, body header .inner nav ul li a:focus, body header .inner nav ul li a .selected {
+body header .inner nav ul li a:hover, body header .inner nav ul li a:focus, body header .inner nav ul li a.active {
   color: #84B5A5;
 }
 body header .inner nav ul li:last-child a {
@@ -552,6 +552,7 @@ body.contact main form.sent__wrap .sent__inner .form__txt {
 
 body.news {
   height: 100vh;
+  background-color: #000;
   overflow: hidden;
 }
 body.news .wrap {
@@ -573,7 +574,7 @@ body.news main {
 }
 body.news main .inner {
   max-width: 960px;
-  height: 60%;
+  height: 60vh;
   z-index: 1;
 }
 body.news main .inner .news__head {
@@ -1461,6 +1462,9 @@ body.aboutus main .inner {
   body header .mob-header ul a {
     color: #a5a5a5;
   }
+  body header .mob-header ul a:hover, body header .mob-header ul a:focus, body header .mob-header ul a.active {
+    color: #fff;
+  }
   body header .mob-header.active .ham-btn span:first-child {
     transform: matrix(-0.7071, -0.7071, 0.7071, -0.7071, 0, 7);
   }
@@ -1480,7 +1484,7 @@ body.aboutus main .inner {
     padding-bottom: 5%;
   }
   body footer {
-    height: 15vh;
+    height: 70px;
   }
   body footer .inner .snsWrap {
     padding-bottom: 0;
@@ -1490,6 +1494,20 @@ body.aboutus main .inner {
   }
   body footer .inner .snsWrap a img {
     width: 30px;
+  }
+  body.news {
+    overflow: visible;
+  }
+  body.news main {
+    background-color: gold;
+    padding-top: 90px;
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    font-size: 11px;
+  }
+  body.news main .inner {
+    min-height: 500px;
   }
   body.news main .inner .news__head {
     padding-left: 0;
@@ -1504,7 +1522,16 @@ body.aboutus main .inner {
     padding-right: 0;
   }
   body.news main .inner .news__main .news__list li {
+    width: 25%;
     padding: 0 4%;
+    background-image: none;
+  }
+  body.news main .inner .news__main .news__list li.active, body.news main .inner .news__main .news__list li:hover, body.news main .inner .news__main .news__list li:focus {
+    background-image: none;
+    color: #006266;
+  }
+  body.news footer {
+    position: static;
   }
   body.news footer .inner > * {
     position: static;
@@ -1512,6 +1539,9 @@ body.aboutus main .inner {
   body.news footer .inner .infoWrap {
     background: none;
     align-items: center;
+  }
+  body.news footer .inner::after {
+    display: none;
   }
   body.contact main {
     font-size: 15px;

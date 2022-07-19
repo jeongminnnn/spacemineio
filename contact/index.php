@@ -39,7 +39,7 @@
             <li><a href="/news/" title="news">NEWS</a></li>
             <li><a href="https://spacemine.gitbook.io/spacemine_whitepaper/" title="gitbook">GITBOOK</a></li>
             <li><a href="/aboutus/" title="about_us">ABOUT US</a></li>
-            <li><a href="/contact/" title="contact">CONTACT</a></li>
+            <li><a class="active" href="/contact/" title="contact">CONTACT</a></li>
           </ul>
         </nav>
       </div>
@@ -53,7 +53,7 @@
           <li><a href="/news/" title="news">NEWS</a></li>
           <li><a href="https://spacemine.gitbook.io/spacemine_whitepaper/" title="gitbook">GITBOOK</a></li>
           <li><a href="/aboutus/" title="about_us">ABOUT US</a></li>
-          <li><a href="/contact/" title="contact">CONTACT</a></li>
+          <li><a class="active" href="/contact/" title="contact">CONTACT</a></li>
         </ul>
       </div>
     </header>
