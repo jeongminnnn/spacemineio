@@ -1,1 +1,0 @@
-const headerEle = document.getElementById('header');

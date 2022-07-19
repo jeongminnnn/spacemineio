@@ -4,12 +4,10 @@ $color--aqua--hov: #4D9DA1;
 $color--gray : #808080;
 $color--darkAqua : #006266;
 $color--black : #000;
-$color--lightblack : #0c0c0c;
 $color--white : #eee;
 $color--darkgray : #171719;
 
 $news--white : #ddd;
-$news--darkwhite : #ddd;
 $news--black : #050801;
 
 $header--gradient : #111029;
@@ -22,14 +20,43 @@ $color--main4 : #D09F27;
 
 
 ///////////////////////////// font /////////////////////////////
+@font-face {
+    font-family: 'Brunel Deck';
+    src: local('Brunel Deck Semibold'), local('Brunel-Deck-Semibold'),
+        url('../news/font/BrunelDeck-Semibold.woff2') format('woff2'),
+        url('../news/font/BrunelDeck-Semibold.woff') format('woff'),
+        url('../news/font/BrunelDeck-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Benton';
+    src: url('../news/font/benton.ttf') format('ttf');
+}
+
 $font--sub0 : labDigi;
 $font--main : nulshock;
 $font--basic : sans-serif;
 $font-team-title: 'Montserrat', sans-serif;
 $font-team-main: 'Catamaran', sans-serif;
+$font-news-title: 'Brunel Deck', Georgia, serif;
+$font-news-main: Georgia, serif;
+$font-news-cate: Benton, Helvetica, Arial, sans-serif;
 
 
 ///////////////////////////// mixin /////////////////////////////
+@mixin bg_area ($url:'/img/sub/background.gif') {
+    background-image: url($url);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 @mixin abs--lftTop($left:0, $top:0) {
     position: absolute;
     left: $left;
@@ -78,17 +105,19 @@ $font-team-main: 'Catamaran', sans-serif;
 
 ///////////////////////////// breakpoint /////////////////////////////
 $breakpoint-mobile: 319px;
-$breakpoint-laptop: 1680px;
-$breakpoint-desktop: 1024px;
-$breakpoint-tablet: 850px;
-@mixin mobile {     // mobile ~ desktop
-    @media (min-width: #{$breakpoint-mobile}) and (max-width: #{$breakpoint-desktop - 1px}) {
+$breakpoint-tablet: 849px;
+$breakpoint-laptop: 1024px;
+$breakpoint-desktop: 1200px;
+
+// @mixin mobile-tablet
+@mixin -tablet {
+    @media all and (max-width: #{$breakpoint-tablet}) {
         @content;
     }
 }
 
-@mixin desktop {    // desktop ~
-    @media (min-width: #{$breakpoint-desktop}) {
+@mixin tablet- {    // desktop ~
+    @media (min-width: #{$breakpoint-tablet}) {
         @content;
     }
 }
@@ -236,5 +265,15 @@ $breakpoint-tablet: 850px;
     }
     50%, 100%{
         bottom: 100%;
+    }
+}
+
+@keyframes msgSent {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
     }
 }

@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Brunel Deck';
+    src: local('Brunel Deck Semibold'), local('Brunel-Deck-Semibold'),
+        url('BrunelDeck-Semibold.woff2') format('woff2'),
+        url('BrunelDeck-Semibold.woff') format('woff'),
+        url('BrunelDeck-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
