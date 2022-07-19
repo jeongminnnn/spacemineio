@@ -1,25 +1,20 @@
+let productSwiper
+
 window.addEventListener('DOMContentLoaded', () => {
-    {
-        const productSwiper = new Swiper('.swiper', {
-            observer: true,
-            runCallbacksOnInit: true,
-            observer: true,
-            navigation: {
-                nextEl: '.swiper-button-next',
-                prevEl: '.swiper-button-prev',
-            },
-            pagination: {
-                el: '.swiper-pagination',
-                type: "progressbar"
-            },
-        });
-        productSwiper.updateSize();
-        productSwiper.updateSlides();
-        productSwiper.updateProgress();
-        productSwiper.updateSlidesClasses();
-        productSwiper.slideTo(0);
-        productSwiper.scrollbar.updateSize();
-    }
+
+    productSwiper = new Swiper('.swiper', {
+        observer: true,
+        runCallbacksOnInit: true,
+        observer: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        pagination: {
+            el: '.swiper-pagination',
+            type: "progressbar"
+        },
+    });
 })
 
 function newsClick(thiss) {
@@ -35,4 +30,11 @@ function newsClick(thiss) {
 
     slideLi.forEach( ele => ele.classList.add('isNone'))
     slideLiSel.forEach( ele => ele.classList.remove('isNone'))
+
+    productSwiper.updateSize();
+    productSwiper.updateSlides();
+    productSwiper.updateProgress();
+    productSwiper.updateSlidesClasses();
+    productSwiper.slideTo(0);
+    productSwiper.scrollbar.updateSize();
 }
