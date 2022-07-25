@@ -1,18 +1,97 @@
-*{margin:0; padding:0;}
-body{margin:0; padding:0;}
-li{list-style-type:none;}
-a:link, a:visited{text-decoration:none; color:#000;}
-a {cursor: pointer;}
-img{border:none;}
-body, header, section, footer, nav, div, p, ul, ul li, ol, ol li, h1, h2, h3, dl, dl dt, dl dd{margin:0; padding:0;}
-header, section, footer, nav, article, aside{display:block;}
+* {
+    margin: 0;
+    padding: 0;
+}
 
-input[type="button"], input[type="submit"], input[type="reset"], button{cursor:pointer;}
+body {
+    margin: 0;
+    padding: 0;
+}
 
-@font-face{font-family:"Gotham"; src:url("../font/Gotham-Medium.ttf");}
-@font-face{font-family:"nulshock"; src:url("../font/nulshock bd.ttf");}
-@font-face{font-family:"labDigi"; src:url("../font/labDigi.ttf");}
-@font-face{font-family:"NotoSans"; src:url("../font/NotoSansCJKjp-Regular.otf");}
+li {
+    list-style-type: none;
+}
+
+a:link,
+a:visited {
+    text-decoration: none;
+    color: #000;
+}
+
+a {
+    cursor: pointer;
+}
+
+img {
+    border: none;
+}
+
+body,
+header,
+section,
+footer,
+nav,
+div,
+p,
+ul,
+ul li,
+ol,
+ol li,
+h1,
+h2,
+h3,
+dl,
+dl dt,
+dl dd {
+    margin: 0;
+    padding: 0;
+}
+
+header,
+section,
+footer,
+nav,
+article,
+aside {
+    display: block;
+}
+
+fieldset {
+    border: none;
+}
+
+input, textarea, select {
+    border: 0;
+    outline: none;
+}
+
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+button {
+    cursor: pointer;
+}
+
+@font-face {
+    font-family: "Gotham";
+    src: url("../font/Gotham-Medium.ttf");
+}
+
+@font-face {
+    font-family: "nulshock";
+    src: url("../font/nulshock bd.ttf");
+}
+
+@font-face {
+    font-family: "labDigi";
+    src: url("../font/labDigi.ttf");
+}
+
+@font-face {
+    font-family: "NotoSans";
+    src: url("../font/NotoSansCJKjp-Regular.otf");
+}
+
 @font-face {
     font-family: 'GongGothicMedium';
     src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff') format('woff');
@@ -20,5 +99,12 @@ input[type="button"], input[type="submit"], input[type="reset"], button{cursor:p
     font-style: normal;
 }
 
-#wrap{width:100%;}
-.blind{position:absolute; left:-9999px; width:1px; height:1px; font-size:1px; line-height:0; overflow:hidden;}
+.blind {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    font-size: 1px;
+    line-height: 0;
+    overflow: hidden;
+}

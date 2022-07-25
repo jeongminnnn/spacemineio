@@ -1,7 +1,7 @@
-let productSwiper;
+let productSwiper
 
 window.addEventListener('DOMContentLoaded', () => {
-    
+
     productSwiper = new Swiper('.swiper', {
         observer: true,
         runCallbacksOnInit: true,
@@ -17,28 +17,19 @@ window.addEventListener('DOMContentLoaded', () => {
     });
 })
 
-function newsClk(thiss) {
+function newsClick(thiss) {
 
-    // news__list bg 변경
-    const listLi = document.querySelectorAll('.news__list li')
-    listLi.forEach( (ele) => {
-        ele.classList.remove('active')
+    document.querySelectorAll('.news__list li').forEach( el => {
+        el.classList.remove('active')
     })
     thiss.classList.add('active')
 
-    // swiper filtering
-    const filter = thiss.dataset.value;
-    const slideLi = document.querySelectorAll(`.swiper-slide`);
-    const slideLiSel = document.querySelectorAll(`.swiper-slide${filter}`);
+    const filter = thiss.dataset.value
+    const slideLi = document.querySelectorAll('.swiper-slide')
+    const slideLiSel = document.querySelectorAll(`.swiper-slide${filter}`)
 
-    slideLi.forEach( (ele) => {
-
-        ele.style.display = 'none'
-    })
-    slideLiSel.forEach( (ele) => {
-
-        ele.style.display = ''
-    })
+    slideLi.forEach( ele => ele.classList.add('isNone'))
+    slideLiSel.forEach( ele => ele.classList.remove('isNone'))
 
     productSwiper.updateSize();
     productSwiper.updateSlides();
@@ -46,6 +37,4 @@ function newsClk(thiss) {
     productSwiper.updateSlidesClasses();
     productSwiper.slideTo(0);
     productSwiper.scrollbar.updateSize();
-
-    return false;
 }
