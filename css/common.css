@@ -664,7 +664,7 @@ body.contact header {
 }
 body.contact main {
   padding-top: calc(92px + 10vh);
-  padding-bottom: 25vh;
+  padding-bottom: 26vh;
   background-image: url("/img/sub/background.gif");
   background-size: cover;
   background-repeat: no-repeat;

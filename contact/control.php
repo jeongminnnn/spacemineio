@@ -26,6 +26,6 @@
 		('$names', '$email', '$subjects', '$msg', NOW(), '$compName', '$compWeb', '$compCountry', '$compDesc')";
 
 		mysqli_query($conn, $sql);
-		echo "<meta http-equiv='Refresh' content='1; url=./result.html'/>";
+		echo "<meta http-equiv='Refresh' content='1; url=./result.php'/>";
 	}
 ?>
